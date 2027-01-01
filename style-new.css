@@ -1,151 +1,66 @@
-/* ===== RESET ===== */
-* {
-  box-sizing: border-box;
+
+/* ===== NEW HOMEPAGE ELEMENTS ===== */
+
+.tagline {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 13px;
+  color: #2f4f3f;
 }
 
-/* ===== BODY ===== */
-body {
-  margin: 0;
-  font-family: Georgia, serif;
-  background: #dbe6df;
-  color: #344e41;
-  font-size: 17px;
-  line-height: 1.7;
-}
-
-/* ===== CONTAINER ===== */
-.container {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 16px;
-}
-
-/* ===== HEADER ===== */
-.header {
+.intro {
   text-align: center;
 }
 
-/* ===== LOGO ===== */
-.logo {
-  width: 60px;
-  display: block;
-  margin: 0 auto 10px;
-  border-radius: 50%;
+.free-consultation {
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #1b4332;
+  margin-top: 20px;
 }
 
-/* ===== HERO ===== */
-.hero {
-  text-align: center;
-  margin-bottom: 30px;
-}
-
-/* ===== MENU ===== */
-.menu {
-  display: flex;
-  justify-content: center;
-  gap: 25px;
-  margin: 20px 0;
-}
-
-.menu a {
+.main-button {
+  display: inline-block;
+  background: #344e41;
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 8px;
   text-decoration: none;
-  font-size: 16px;
-  color: #2f4f4f;
-}
-
-.menu a:hover {
-  text-decoration: underline;
-}
-
-/* ===== SECTION BOX (MAIN DESIGN) ===== */
-.section-box {
-  background-color: #e4ebe6;
-  padding: 22px;
-  border-radius: 14px;
-  margin-bottom: 22px;
-}
-
-/* ===== TEXT ===== */
-p {
-  font-size: 17px;
-  margin-bottom: 12px;
-}
-
-li {
-  font-size: 17px;
-}
-
-/* ===== HEADINGS ===== */
-h1 {
-  font-size: 28px;
-  margin-bottom: 12px;
+  margin: 10px 0;
   text-align: center;
 }
 
-h2 {
-  font-size: 22px;
-  margin-bottom: 10px;
+.main-button:hover {
+  background: #1b4332;
+}
+
+.service-box {
+  border: 1px solid #c4d5ca;
+}
+
+.service-link {
+  display: inline-block;
+  font-weight: bold;
+  margin-top: 12px;
   color: #1b4332;
 }
 
-/* ===== LINKS ===== */
-a {
-  text-decoration: none;
-  color: #2f4f4f;
-}
-
-/* underline links only inside content boxes */
-.section-box a {
-  text-decoration: underline;
-}
-
-/* ===== IMAGES ===== */
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-.profile-img {
-  width: 220px;
-  display: block;
-  margin: 20px auto;
-  border-radius: 12px;
-}
-
-/* ===== LISTS ===== */
-ul {
-  padding-left: 18px;
-}
-
-/* ===== FOOTER ===== */
-footer {
-  margin-top: 30px;
-  padding-top: 15px;
-  border-top: 1px solid #ddd;
-  font-size: 14px;
-  color: #666;
+.brand-line {
   text-align: center;
+  font-weight: bold;
+  letter-spacing: 1px;
 }
 
-/* ===== MOBILE ===== */
-@media (max-width: 768px) {
-  body {
-    font-size: 16px;
+.menu {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 480px) {
+  .main-button {
+    display: block;
   }
 
-  h1 {
-    font-size: 24px;
-  }
-
-  h2 {
-    font-size: 20px;
-  }
-
-  .container {
-    padding: 14px;
-  }
-
-  .menu {
-    gap: 15px;
+  .section-box {
+    padding: 18px;
   }
 }
